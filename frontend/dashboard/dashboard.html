@@ -47,6 +47,10 @@
               <label for="price">Price: </label>
               <input type="number" id="price" name="price" step="0.01" />
             </div>
+            <div class="form-input">
+              <label for="image">Image: </label>
+              <input type="text" id="image" name="image"  />
+            </div>
             <div class="btn-wrapper">
                 <button class="submit-btn" type="submit" id="add-book">Add book</button>
             </div>
@@ -54,8 +58,36 @@
         </div>
       </div>
 
-      <section>
-        main content
+      <section class="content-container">
+        <div>
+          <h2 class="title">
+            Books library
+          </h2>
+
+        </div>
+
+        <div class="table-container">
+          <table class="books-table" id="books-table">
+            <thead class="table-head">
+      
+              <tr>
+                <th>No</th>
+                <th>Name</th>
+                <th>Author</th>
+                <th>Description</th>
+                <th>Price</th>
+                <th>Image cover</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="table-body">
+              
+            </tbody>
+          </table>
+          <div class="empty-state" id="emptystate"></div>
+          <p>No books found yet</p>
+          <p>click to add book</p>
+        </div>
       </section>
     </main>
 

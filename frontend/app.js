@@ -61,7 +61,7 @@ const navLinks = [
     {
         label:'Dashboard',
         active: false,
-        link:'/dashboard/dashboard.html'
+        link:'/frontend/dashboard/dashboard.html'
 
     },
     {
